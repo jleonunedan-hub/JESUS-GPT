@@ -1,0 +1,6 @@
+{
+  "name": "Jesús GPT",
+  "description": "Asistente educativo en español que explica paso a paso y con palabras sencillas matemáticas, ciencias, tecnología, historia y programación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
